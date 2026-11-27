@@ -1,25 +1,13 @@
 # Skills
 
-Collection of custom skills and tooling.
+Personal agent skills compatible with `npx skills`.
 
-## Overview
-
-This repository holds reusable skills, configurations, and helper tooling.
-
-## Structure
-
-```
-.
-└── README.md
-```
-
-## Getting Started
+## Install
 
 ```bash
-git clone git@github.com:OmTanakorn/Skills.git
-cd Skills
+npx skills add OmTanakorn/Skills -g
 ```
 
-## License
+## Included Skills
 
-MIT
+- `commit-convention` — Conventional Commits and PR workflow conventions.
